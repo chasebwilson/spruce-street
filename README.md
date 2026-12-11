@@ -6,23 +6,27 @@ referral partners, not prospective residents.
 
 **Live:** https://sprucestreetrecovery.com
 
-Static, dependency-free: one `index.html`, one stylesheet, one small script. No build
+Static, dependency-free: three pages, one shared stylesheet, one small script. No build
 step. Open `index.html` directly, or `python3 -m http.server` from this directory to
 preview with correct paths.
 
 ## Layout
 
 ```
-index.html          the whole page
-css/styles.css      all styles; fonts self-hosted from fonts/
-js/main.js          sticky header, mobile menu, scroll reveals, nav highlighting
+index.html          landing page: one duotone photo, headline, two buttons
+overview.html       the Program Overview: bridge photo, summary paragraph, PDF link
+founders.html       "Who we are": both bios, then #contact (Talk with the founders form)
+contact.html        redirect only: old URL → founders.html#contact
+css/site.css        shared faces and palette; each page's layout is in its own <style>
+js/main.js          contact form submission (other handlers are inert on these pages)
 docs/               Program Overview PDF + its cover image
-images/             founder portraits
+images/             founder portraits, social card, tree mark
+images/photos/      the four Philadelphia photos (public domain / CC0), web-sized
 fonts/              Libre Caslon Display/Text, Chivo, Space Mono (woff2)
+mockups/            local design explorations; git-ignored, never deployed
 CNAME               pins the custom domain for GitHub Pages
 .nojekyll           stops GitHub from running Jekyll over the files
 ```
-
 ## Deploying
 
 GitHub Pages serves `main` from the repo root. Push to `main` and it deploys.
@@ -37,6 +41,16 @@ are live mailboxes on this domain. The MX, SPF, DKIM, `_dmarc`, `autodiscover`, 
 ## Editorial rules
 
 Recorded so they don't get silently undone:
+
+- **The December 2026 redesign is deliberately sparse.** Very little text, one photo per
+  page, the spruce/cream duotone (greyscale photo multiplied onto ivory, spruce layered
+  with `lighten`). Full colour was tried and rejected. The landing headline is "Growth,
+  day to day." and the status line reads "Opening summer of 2027". The PDF still says
+  "end of 2027" in four places; that was left alone on purpose.
+- **The founders intro does not name New Life House** ("residents of a long-term recovery
+  program in California"). Ty's own bio does name it, as his employer.
+- Some rules below (sections, nav, disclaimer count, founder cards in `index.html`)
+  describe the pre-redesign single page and are kept for history.
 
 - **Spruce Street is a recovery program, not a sober living.** Never describe it as
   sober living. The phrase stays in exactly two places, both naming the category Spruce

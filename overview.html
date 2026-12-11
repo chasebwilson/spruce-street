@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16352B">
+<title>The Program Overview — Spruce Street</title>
+<meta name="description" content="Read the Spruce Street Program Overview: a long-term, structured recovery community for men in Philadelphia built on everyday community life, shared responsibility and the Twelve Steps.">
+<link rel="canonical" href="https://sprucestreetrecovery.com/overview.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spruce Street">
+<meta property="og:url" content="https://sprucestreetrecovery.com/overview.html">
+<meta property="og:title" content="The Program Overview — Spruce Street">
+<meta property="og:description" content="The Spruce Street Program Overview (PDF, 40 pages).">
+<meta property="og:image" content="https://sprucestreetrecovery.com/images/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spruce Street — a twelve-month recovery program for men, Philadelphia">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Program Overview — Spruce Street">
+<meta name="twitter:description" content="The Spruce Street Program Overview (PDF, 40 pages).">
+<meta name="twitter:image" content="https://sprucestreetrecovery.com/images/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316352B'/%3E%3Cg transform='translate(17.5,9) scale(0.95)' fill='none' stroke='%23F3EFE3' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.88 7.85 L15.31 1.6 L18.74 7.85'/%3E%3Cpath d='M10.35 14.1 L15.31 7.85 L20.27 14.1'/%3E%3Cpath d='M8.25 20.83 L15.31 14.1 L22.37 20.83'/%3E%3Cpath d='M5.71 27.41 L15.31 20.75 L24.91 27.41'/%3E%3Cpath d='M3.82 34.46 L15.31 27.2 L26.8 34.46'/%3E%3Cpath d='M1.6 40.39 L15.31 33.25 L29.02 40.39'/%3E%3Cpath d='M15.31 37.52 L15.31 44.92'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/LibreCaslonDisplay-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/LibreCaslonText-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<style>
+  body { background: var(--paper); color: var(--ink); }
+  .split { min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: 1fr minmax(440px, 44%); }
+
+  /* Left: the Ben Franklin Bridge in the site's spruce/cream duotone. */
+  .art { position: relative; overflow: hidden; isolation: isolate; background: var(--spruce);
+         padding: clamp(24px, 3.2vw, 44px); display: grid; grid-template-rows: auto 1fr; }
+  .duo { position: absolute; inset: 0; z-index: -1; background: var(--ivory); }
+  .duo img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%;
+             filter: grayscale(1) contrast(1.25) brightness(1.08); mix-blend-mode: multiply; }
+  .duo::after { content: ""; position: absolute; inset: 0; background: var(--spruce); mix-blend-mode: lighten; }
+  .mark { display: flex; align-items: center; gap: 12px; color: var(--spruce); text-decoration: none;
+          font-family: var(--f-display); font-size: 22px; width: fit-content; }
+  .mark svg { width: 17px; height: 26px; }
+
+  /* Right: the document. */
+  .panel { display: grid; align-content: center; padding: clamp(32px, 4.6vw, 76px); }
+  .doc { display: grid; grid-template-columns: 150px 1fr; gap: 30px; align-items: end; margin-bottom: 34px; }
+  .cover { display: block; box-shadow: 0 1px 2px rgba(38,35,28,.12), 0 12px 30px -10px rgba(38,35,28,.35); transition: transform .25s; }
+  .cover:hover { transform: translateY(-3px); }
+  .cover img { display: block; width: 100%; height: auto; }
+  .eyebrow { font-family: var(--f-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--copper); margin: 0 0 12px; }
+  h1 { font-family: var(--f-display); font-weight: 400; color: var(--spruce); margin: 0;
+       font-size: clamp(40px, 4vw, 62px); line-height: 1; letter-spacing: -.015em; }
+  .panel p.body { font-size: 17px; line-height: 1.6; margin: 0 0 16px; max-width: 34rem; }
+  .actions { display: flex; align-items: center; gap: 20px; margin-top: 30px; flex-wrap: wrap; }
+  .btn { font-family: var(--f-sans); font-size: 15px; letter-spacing: .03em; text-decoration: none;
+         padding: 15px 30px; background: var(--copper); border: 1px solid var(--copper); color: var(--ivory); transition: background .2s; }
+  .btn:hover { background: #864220; }
+  .meta { font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .back { margin-top: 40px; font-family: var(--f-sans); font-size: 14px; }
+  .back a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+  .back a + a { margin-left: 22px; }
+  .tree-mark { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+  @media (max-width: 900px) {
+    .split { grid-template-columns: 1fr; }
+    .art { min-height: 56vh; }
+    .doc { grid-template-columns: 110px 1fr; gap: 20px; }
+  }
+</style>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true"><symbol id="tree" viewBox="0 0 30.62 46.92"><path d="M11.88 7.85 L15.31 1.60 L18.74 7.85"/><path d="M10.35 14.10 L15.31 7.85 L20.27 14.10"/><path d="M8.25 20.83 L15.31 14.10 L22.37 20.83"/><path d="M5.71 27.41 L15.31 20.75 L24.91 27.41"/><path d="M3.82 34.46 L15.31 27.20 L26.80 34.46"/><path d="M1.60 40.39 L15.31 33.25 L29.02 40.39"/><path d="M15.31 37.52 L15.31 44.92"/></symbol></svg>
+
+<div class="split">
+  <section class="art">
+    <div class="duo"><img src="images/photos/ben-franklin-bridge.jpg" alt="The Ben Franklin Bridge spanning the Delaware River at dusk, with the city low on the far shore."></div>
+    <a class="mark" href="./" aria-label="Spruce Street — home"><svg class="tree-mark" aria-hidden="true"><use href="#tree"/></svg>Spruce Street</a>
+  </section>
+
+  <main class="panel" id="main">
+    <div class="doc">
+      <a class="cover" href="docs/Spruce-Street-Program-Overview.pdf" target="_blank" rel="noopener" aria-label="Open the Spruce Street Program Overview (PDF)">
+        <img src="docs/program-overview-cover.png" width="1275" height="1650" alt="Cover of the Spruce Street Program Overview">
+      </a>
+      <div>
+        <p class="eyebrow">The document</p>
+        <h1>The Program Overview</h1>
+      </div>
+    </div>
+    <p class="body">Spruce Street is a long-term, structured recovery community for men that uses everyday community life, shared responsibility, and interpersonal relationships as the foundation for recovery. Through peer mentorship, daily structure, and mutual accountability, residents learn to put the principles of the Twelve Steps into practice in their daily lives. The community itself serves as a microcosm of society, providing an environment in which residents develop healthy habits, meaningful relationships, and practical life skills as they gradually work toward greater independence, personal growth, and lasting sobriety. To learn more about our approach and program structure, explore our Program Overview below.</p>
+    <div class="actions">
+      <a class="btn" href="docs/Spruce-Street-Program-Overview.pdf" target="_blank" rel="noopener">Open the Program Overview</a>
+      <span class="meta">PDF · 40 pages</span>
+    </div>
+  </main>
+</div>
+</body>
+</html>

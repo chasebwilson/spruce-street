@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16352B">
+<title>Meet the Founders — Spruce Street</title>
+<meta name="description" content="Ty Stillerman and Chase Wilson, the co-founders of Spruce Street, and how to start a conversation with them.">
+<link rel="canonical" href="https://sprucestreetrecovery.com/founders.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spruce Street">
+<meta property="og:url" content="https://sprucestreetrecovery.com/founders.html">
+<meta property="og:title" content="Meet the Founders — Spruce Street">
+<meta property="og:description" content="Meet Ty Stillerman and Chase Wilson, and talk with the founders of Spruce Street.">
+<meta property="og:image" content="https://sprucestreetrecovery.com/images/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spruce Street — a twelve-month recovery program for men, Philadelphia">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meet the Founders — Spruce Street">
+<meta name="twitter:description" content="Meet Ty Stillerman and Chase Wilson, and talk with the founders of Spruce Street.">
+<meta name="twitter:image" content="https://sprucestreetrecovery.com/images/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316352B'/%3E%3Cg transform='translate(17.5,9) scale(0.95)' fill='none' stroke='%23F3EFE3' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.88 7.85 L15.31 1.6 L18.74 7.85'/%3E%3Cpath d='M10.35 14.1 L15.31 7.85 L20.27 14.1'/%3E%3Cpath d='M8.25 20.83 L15.31 14.1 L22.37 20.83'/%3E%3Cpath d='M5.71 27.41 L15.31 20.75 L24.91 27.41'/%3E%3Cpath d='M3.82 34.46 L15.31 27.2 L26.8 34.46'/%3E%3Cpath d='M1.6 40.39 L15.31 33.25 L29.02 40.39'/%3E%3Cpath d='M15.31 37.52 L15.31 44.92'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/LibreCaslonDisplay-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/LibreCaslonText-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<style>
+  body { background: var(--paper); color: var(--ink); }
+  /* Top band: Rittenhouse Square in the same spruce/cream duotone as the landing page. */
+  .band { position: relative; overflow: hidden; isolation: isolate; background: var(--spruce); color: var(--ivory);
+          min-height: 64vh; display: grid; grid-template-rows: auto 1fr; padding: clamp(24px, 3.2vw, 44px) clamp(20px, 4vw, 56px); }
+  .duo { position: absolute; inset: 0; z-index: -1; background: var(--ivory); }
+  .duo img { width: 100%; height: 100%; object-fit: cover; object-position: center 70%;
+             filter: grayscale(1) contrast(1.25) brightness(1.08); mix-blend-mode: multiply; }
+  .duo::after { content: ""; position: absolute; inset: 0; background: var(--spruce); mix-blend-mode: lighten; }
+  .duo::before { content: ""; position: absolute; inset: 0; z-index: 1;
+                 background: linear-gradient(180deg, rgba(243,239,227,.82) 0%, rgba(243,239,227,0) 20%), linear-gradient(0deg, rgba(22,53,43,.95) 0%, rgba(22,53,43,.5) 40%, rgba(22,53,43,0) 70%); }
+  .mark { display: flex; align-items: center; gap: 12px; color: var(--spruce); text-decoration: none;
+          font-family: var(--f-display); font-size: 22px; width: fit-content; }
+  .mark svg { width: 17px; height: 26px; }
+  .band-copy { align-self: end; max-width: 46rem; }
+  .eyebrow { font-family: var(--f-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--copper-bright); margin: 0 0 14px; }
+  h1 { font-family: var(--f-display); font-weight: 400; margin: 0 0 18px; font-size: clamp(44px, 5.6vw, 88px); line-height: .98; letter-spacing: -.015em; }
+  .band-copy p.intro { font-size: 18px; line-height: 1.55; color: rgba(243,239,227,.9); margin: 0; }
+
+  .founders { max-width: 1100px; margin: 0 auto; padding: clamp(56px, 7vw, 104px) clamp(20px, 4vw, 56px) clamp(40px, 5vw, 64px); }
+  .founder-card { display: grid; grid-template-columns: 138px 1fr; gap: clamp(24px, 4vw, 56px); padding: clamp(36px, 4vw, 56px) 0; border-top: 1px solid var(--line); }
+  .founder-card:last-child { border-bottom: 1px solid var(--line); }
+  /* 138px cap: Chase's portrait comes from a small source (see README). */
+  .founder-photo { width: 138px; height: 138px; object-fit: cover; filter: grayscale(1); }
+  .founder-card h3 { margin: 0 0 22px; color: var(--spruce); font-family: var(--f-display); font-size: clamp(31px, 3vw, 41px); font-weight: 400; line-height: 1.05; }
+  .founder-body p { font-size: 17px; line-height: 1.65; margin: 0 0 16px; max-width: 42rem; }
+  .text-link { font-family: var(--f-sans); font-size: 14.5px; color: var(--copper); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+  .next { max-width: 1100px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px) clamp(56px, 7vw, 96px); display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn { font-family: var(--f-sans); font-size: 15px; letter-spacing: .03em; text-decoration: none; padding: 15px 28px; border: 1px solid var(--spruce); color: var(--spruce); }
+  .btn.solid { background: var(--copper); border-color: var(--copper); color: var(--ivory); }
+  /* Contact, merged in from the old Talk with the founders page. */
+  .contact { display: grid; grid-template-columns: 46% 1fr; min-height: 100vh; min-height: 100svh; }
+  .c-art { position: relative; overflow: hidden; isolation: isolate; background: var(--spruce); color: var(--ivory);
+           display: grid; padding: clamp(24px, 3.2vw, 44px); }
+  .c-art .duo { inset: 0 0 26% 0; }
+  .c-art .duo img { object-position: 58% 40%; }
+  .c-art .duo::before { background: linear-gradient(0deg, rgba(22,53,43,1) 0%, rgba(22,53,43,.6) 34%, rgba(22,53,43,0) 56%); }
+  .c-intro { align-self: end; max-width: 30rem; }
+  .c-intro h2 { font-family: var(--f-display); font-weight: 400; margin: 0 0 18px; font-size: clamp(40px, 4.4vw, 68px); line-height: 1; letter-spacing: -.015em; }
+  .c-intro p { margin: 0 0 14px; font-size: 16.5px; line-height: 1.55; color: rgba(243,239,227,.88); }
+  .c-intro .direct { font-family: var(--f-sans); font-size: 13.5px; letter-spacing: .02em; margin-top: 22px; }
+  .c-intro .direct a { color: var(--ivory); text-decoration: none; border-bottom: 1px solid rgba(243,239,227,.45); margin-right: 14px; white-space: nowrap; }
+  .c-panel { display: grid; align-items: center; padding: clamp(28px, 4.4vw, 72px); }
+  .c-panel form { max-width: 34rem; width: 100%; }
+  .field { margin-bottom: 22px; }
+  .field label { display: block; font-family: var(--f-sans); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .optional { text-transform: none; letter-spacing: 0; font-style: italic; font-family: var(--f-serif); opacity: .8; margin-left: 6px; }
+  .field input, .field textarea { width: 100%; font: inherit; font-size: 17px; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 8px 0 10px; border-radius: 0; outline: none; transition: border-color .2s; }
+  .field textarea { resize: vertical; min-height: 140px; border: 1px solid var(--line); padding: 12px 14px; background: rgba(255,255,255,.35); }
+  .field input:focus, .field textarea:focus { border-color: var(--spruce); }
+  .hp { position: absolute; left: -9999px; }
+  .actions { display: flex; align-items: center; gap: 18px; margin-top: 6px; }
+  .actions button { font-family: var(--f-sans); font-size: 15px; letter-spacing: .03em; cursor: pointer; padding: 15px 34px; border: 1px solid var(--copper); background: var(--copper); color: var(--ivory); }
+  .note { margin: 24px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+  .status { font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: 28px; }
+  .form-status { margin: 0; font-size: 15px; color: var(--muted); }
+  .form-status.is-error { color: var(--copper); }
+  .form-sent { margin: 0; color: var(--spruce); font-size: 20px; line-height: 1.5; }
+  .actions button:disabled { opacity: .6; cursor: default; }
+  @media (max-width: 900px) { .contact { grid-template-columns: 1fr; } .c-art { min-height: 62vh; } }
+  /* Phones: photo sits above the copy instead of behind it, so the heading never lands on the towers. */
+  @media (max-width: 640px) { .c-art { min-height: 0; padding-top: 58vw; } .c-art .duo { inset: 0 0 auto 0; height: 74vw; } }
+  .tree-mark { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  @media (max-width: 640px) { .founder-card { grid-template-columns: 1fr; } .founder-photo { width: 110px; height: 110px; } }
+</style>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true"><symbol id="tree" viewBox="0 0 30.62 46.92"><path d="M11.88 7.85 L15.31 1.60 L18.74 7.85"/><path d="M10.35 14.10 L15.31 7.85 L20.27 14.10"/><path d="M8.25 20.83 L15.31 14.10 L22.37 20.83"/><path d="M5.71 27.41 L15.31 20.75 L24.91 27.41"/><path d="M3.82 34.46 L15.31 27.20 L26.80 34.46"/><path d="M1.60 40.39 L15.31 33.25 L29.02 40.39"/><path d="M15.31 37.52 L15.31 44.92"/></symbol></svg>
+
+<section class="band">
+  <div class="duo"><img src="images/photos/rittenhouse-square.jpg" alt="Rittenhouse Square in Philadelphia: paths and benches under tall plane trees."></div>
+  <a class="mark" href="./" aria-label="Spruce Street — home"><svg class="tree-mark" aria-hidden="true"><use href="#tree"/></svg>Spruce Street</a>
+  <div class="band-copy">
+    <h1>Who we are</h1>
+    <p class="intro">We met nearly a decade ago as residents of a long-term recovery program in California. We have remained close friends and active members of the recovery community ever since.</p>
+  </div>
+</section>
+
+<main class="founders">
+      <article class="founder-card">
+        <img class="founder-photo" src="images/ty-stillerman.jpg" width="400" height="400" loading="lazy" alt="Ty Stillerman">
+        <div class="founder-body">
+          <h3>Ty Stillerman</h3>
+          <p>Ty Stillerman is a co-founder of Spruce Street Recovery, where he leads the organization’s daily operations and programming.</p>
+          <p>Ty spent four years as Assistant Program Director of New Life House in Los Angeles, a long-term recovery program that helped inform Spruce Street’s model. In that role, he oversaw daily house operations, worked closely with residents throughout their recovery, and helped foster a structured community built around personal accountability, peer mentorship, and long-term behavioral change. His experience as both a resident and an Assistant Program Director has shaped his approach to recovery and organizational leadership.</p>
+          <p>Most recently, Ty worked at the Foundation for Individual Rights and Expression (FIRE), where much of his work involved getting people who disagree profoundly to talk to each other rather than at each other—which is, as it happens, much of what running a house like this consists of.</p>
+          <p>Ty holds a B.A. in Economics and Public Policy from the University of California, Berkeley.</p>
+          <a class="text-link" href="mailto:ty@sprucestreetrecovery.com?subject=Spruce%20Street%20%E2%80%94%20a%20conversation">ty@sprucestreetrecovery.com</a>
+        </div>
+      </article>
+      <article class="founder-card">
+        <img class="founder-photo" src="images/chase-wilson.jpg" width="400" height="400" loading="lazy" alt="Chase Wilson">
+        <div class="founder-body">
+          <h3>Chase Wilson</h3>
+          <p>Chase Wilson is a co-founder of Spruce Street Recovery, where he leads the organization’s business operations and strategy.</p>
+          <p>Most recently, Chase worked as a researcher at the Lloyd Greif Center for Entrepreneurial Studies at the University of Southern California, where he authored case studies on entrepreneurship. Previously, he spent three years as a Program Manager at The People Concern in Los Angeles, overseeing street outreach efforts that connected individuals experiencing homelessness with treatment, housing, and supportive services.</p>
+          <p>Chase is also a co-owner of Café Tropical, a longstanding Cuban restaurant in Los Angeles that he and a group of partners acquired and reopened. The café serves as a gathering place for the local recovery community, hosting more than 30 twelve-step meetings each week.</p>
+          <p>Chase holds an MBA from the USC Marshall School of Business, a Master’s in Urban Planning from the University of Southern California, and a B.A. in Political Science from the University of California, Santa Barbara.</p>
+          <a class="text-link" href="mailto:chase@sprucestreetrecovery.com?subject=Spruce%20Street%20%E2%80%94%20a%20conversation">chase@sprucestreetrecovery.com</a>
+        </div>
+      </article>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="c-art">
+    <div class="duo"><img src="images/photos/highsmith-skyline-park.jpg" alt="The Philadelphia skyline, with City Hall tower, rising above the trees of Fairmount Park."></div>
+    <div class="c-intro">
+      <h2 id="contact-h">Talk with the founders</h2>
+      <p>We are speaking with clinicians and referral partners to understand whether this model addresses a gap they encounter. We are not asking for referrals, and Spruce Street is not yet open.</p>
+      <p>We both read everything that comes through here, and one of us will reply.</p>
+      <p class="direct">Prefer email? <a href="mailto:ty@sprucestreetrecovery.com">ty@sprucestreetrecovery.com</a> <a href="mailto:chase@sprucestreetrecovery.com">chase@sprucestreetrecovery.com</a></p>
+    </div>
+  </div>
+  <div class="c-panel">
+    <form id="contact-form" method="POST" action="https://formspree.io/f/xrpgklbe" novalidate>
+      <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-org">Practice or organization <span class="optional">optional</span></label><input id="f-org" name="organization" type="text" autocomplete="organization"></div>
+      <div class="field"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="Spruce Street — a conversation">
+      <div class="actions"><button type="submit">Send</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></div>
+      <p class="note">Please don’t include patient names or identifying clinical details. This form is ordinary email, not a secure or HIPAA-covered channel.</p>
+      <p class="status">In development · Opening summer of 2027</p>
+    </form>
+  </div>
+</section>
+<script src="js/main.js" defer></script>
+</body>
+</html>
