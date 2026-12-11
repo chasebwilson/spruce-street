@@ -165,13 +165,12 @@ channel. Do not remove that line.
 
 ## Social preview card
 
-`images/og-image.png` (1200×630) is what appears when the link is texted or posted.
-It is the inverted treatment — cream tree, wordmark and rule on the spruce ground —
-chosen because message threads are full of light cards and a dark one stands out.
-It was drawn to a canvas in the browser using the site's own woff2 faces — Libre Caslon
-Display for the wordmark, Space Mono for the status line — with the tree drawn from the
-same path data as the inline SVG symbol. Remake it that way rather than mocking it up
-elsewhere, or the type will not match.
+`images/og-card.jpg` (1200×630) is what appears when the link is texted or posted. Since
+December 2026 it mirrors the landing page: the duotone Spruce Street rowhouse photo, the
+wordmark on a cream top fade, "Growth, day by day." and the one-line description. It was
+rendered from an HTML page in headless Chrome using `css/site.css`, so the type is the
+site's own Libre Caslon. Remake it the same way if the landing page changes. The old dark
+card (`images/og-image.png`) is kept but no longer referenced.
 
 `og:image` and `twitter:image` **must stay absolute URLs.** Relative paths are ignored by
 most scrapers, so a link would preview with no image at all.
