@@ -45,7 +45,7 @@ Recorded so they don't get silently undone:
 - **The December 2026 redesign is deliberately sparse.** Very little text, one photo per
   page, the spruce/cream duotone (greyscale photo multiplied onto ivory, spruce layered
   with `lighten`). Full colour was tried and rejected. The landing headline is "Growth,
-  day to day." and the status line reads "Opening summer of 2027". The PDF still says
+  day by day." and the status line reads "Opening summer of 2027". The PDF still says
   "end of 2027" in four places; that was left alone on purpose.
 - **The founders intro does not name New Life House** ("residents of a long-term recovery
   program in California"). Ty's own bio does name it, as his employer.
